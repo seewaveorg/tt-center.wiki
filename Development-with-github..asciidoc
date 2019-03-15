@@ -1,0 +1,16 @@
+Welcome to the tt-center wiki Developments page.
+
+It is easy to start development with github collaboratively.
+### First clone the repository.
+
+`git clone  https://github.com/seewaveorg/tt-center.git`
+
+### Do the necessary updates for the source and update back to git hub repository.
+`
+git add .
+git commit -m "Test commit "
+git push origin master `
+
+### Intermittently update your local repository from the remote github repository.
+
+`git pull https://github.com/seewaveorg/tt-center.git`
