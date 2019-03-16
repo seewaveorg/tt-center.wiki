@@ -5,10 +5,10 @@ Hear we suppose you are using mint or ubuntu as the operating system in your dev
 
 ####First you have to install java.
 
-####Then install maven.
+Then install maven.
 ` sudo apt-get install maven '
 
-####Download Intelligent IDEA open source version
+Download Intelligent IDEA open source version
 https://www.jetbrains.com/idea/download/#section=linux
 
 ####Now time to start the project
