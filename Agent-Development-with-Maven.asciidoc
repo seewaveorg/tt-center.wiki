@@ -1,0 +1,22 @@
+## Developing Agent application.
+
+In this project it is expected to use java application with maven build tool and jeditor as the IDE for the development.
+Hear we suppose you are using mint or ubuntu as the operating system in your development pc.
+
+####First you have to install java.
+
+####Then install maven.
+` sudo apt-get install maven '
+
+####Download Intelligent IDEA open source version
+https://www.jetbrains.com/idea/download/#section=linux
+
+####Now time to start the project
+
+`$ mvn archetype:generate -DgroupId={project-packaging} -DartifactId={project-name} -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false'
+
+####For Agent-host
+
+`$ mvn archetype:generate -DgroupId=seewave.com -DartifactId=Agent-host -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false'
+
+This will build the main structure for the project.
