@@ -13,6 +13,7 @@ https://www.jetbrains.com/idea/download/#section=linux
 Then extract the folder and use Install-linux.tar file to know the instructions for installation.
 
 Now time to start the project
+
 https://examples.javacodegeeks.com/enterprise-java/maven/create-java-project-with-maven-example/
 
 we create a new Java project, using the maven-archetype-quickstart template. If the argument archetypeArtifactId is missing, Apache Maven uses the maven-archetype-quickstart template by default.
@@ -27,6 +28,7 @@ For Agent-host
 This will build the main structure for the project.
 Then start idea IDE and import as External model and then maven.
 You can see the structure of the project with sample codes.
+
 More info : https://www.jetbrains.com/help/idea/maven-support.html
 
 
