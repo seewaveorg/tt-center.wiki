@@ -25,3 +25,10 @@ For Agent-host
 `$ mvn archetype:generate -DgroupId=seewave.com -DartifactId=Agent-host -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false'
 
 This will build the main structure for the project.
+Then start idea IDE and import as External model and then maven.
+You can see the structure of the project with sample codes.
+More info : https://www.jetbrains.com/help/idea/maven-support.html
+
+
+
+
