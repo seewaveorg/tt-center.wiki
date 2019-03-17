@@ -14,16 +14,42 @@ Pre Requirement
 2. mvn installation
 3. node installation
 
-        `sudo apt install nodejs`
-        `sudo apt install npm`
+`sudo apt install nodejs`
+
+`sudo apt install npm`
+
+`sudo apt install nodejs-legacy`
+
+4. Update Node Using a Package Manager
+If nvm isn’t for you, a package manager is your next best bet. Node package manager, or npm, helps you discover, share, and use code, along with managing dependencies.
+
+Node comes with npm pre-installed, but the manager is updated more frequently than Node. Run npm -v to see which version you have, then npm install npm@latest -g to install the newest npm update. Run npm -v again if you want to make sure npm updated correctly.
+
+To update Node, you’ll need npm’s handy n module. Run this code to clear npm’s cache, install n, and install the latest stable version of Node:
+
+
+`sudo npm cache clean -f`
+
+`sudo npm install -g n`
+
+`sudo n stable`
+
+
+
+To install the latest release, use n latest. 
+Alternatively, you can run n #.#.# to get a specific Node version.
 
 
 ## JHipster quick start
-* Install JHipster npm install -g generator-jhipster
-* Create a new directory and go into it mkdir myApp && cd myApp
-* Run JHipster and follow instructions on screen jhipster
+* Install JHipster 
+`npm install -g generator-jhipster`
+* Create a new directory and go into it 
+`mkdir myApp && cd myApp`
+* Run JHipster and follow instructions on screen 
+`jhipster`
 * Model your entities with JDL Studio and download the resulting jhipster-jdl.jh file
-* Generate your entities with jhipster import-jdl jhipster-jdl.jh
+* Generate your entities with 
+`jhipster import-jdl jhipster-jdl.jh`
 
 ## Goal
 Our goal is to generate for you a complete and modern Web app or microservice architecture, unifying:
