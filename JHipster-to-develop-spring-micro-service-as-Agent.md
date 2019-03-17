@@ -30,6 +30,13 @@ Pre Requirement
 
 `sudo tar -C /usr/local --strip-components 1 -xJf node-v8.10.0-linux-x64.tar.xz`
 
+Now reboot the pc
+
+`sudo init 6`
+
+Then check the version\
+`node --version`
+
 Update Node Using a Package Manager
 If nvm isn’t for you, a package manager is your next best bet. Node package manager, or npm, helps you discover, share, and use code, along with managing dependencies.
 
@@ -52,11 +59,66 @@ Alternatively, you can run n #.#.# to get a specific Node version.
 
 ## JHipster quick start
 * Install JHipster 
-`npm install -g generator-jhipster`
+`sudo npm install -g generator-jhipster`
 * Create a new directory and go into it 
 `mkdir myApp && cd myApp`
 * Run JHipster and follow instructions on screen 
-`jhipster`
+`sudo jhipster`
+
+`
+ _______________________________________________________________________________________________________________
+# Installation Configuration should be provided.
+
+WARNING! Java 1.8 is not found on your computer. Your Java version is: 9.0.1
+
+? May JHipster anonymously report usage statistics to improve the tool over time? No
+
+? Which *type* of application would you like to create? Monolithic application (recommended for simple projects)
+
+? What is the base name of your application? agent
+
+? What is your default Java package name? com.seewave.agent
+
+? Do you want to use the JHipster Registry to configure, monitor and scale your application? No
+
+? Which *type* of authentication would you like to use? JWT authentication (stateless, with a token)
+
+? Which *type* of database would you like to use? SQL (H2, MySQL, MariaDB, PostgreSQL, Oracle, MSSQL)
+
+? Which *production* database would you like to use? MySQL
+
+? Which *development* database would you like to use? H2 with disk-based persistence
+
+? Do you want to use the Spring cache abstraction? Yes, with the Ehcache implementation (local cache, for a single node)
+
+? Do you want to use Hibernate 2nd level cache? Yes
+
+? Would you like to use Maven or Gradle for building the backend? Maven
+
+? Which other technologies would you like to use? 
+
+? Which *Framework* would you like to use for the client? Angular
+
+? Would you like to enable *SASS* stylesheet preprocessor? No
+
+? Would you like to enable internationalization support? Yes
+
+? Please choose the native language of the application English
+
+? Please choose additional languages to install 
+
+? Besides JUnit and Jest, which testing frameworks would you like to use? 
+
+? Would you like to install other generators from the JHipster Marketplace? Yes
+
+? Which other modules would you like to use? 
+
+Installing languages: en
+
+***
+
+
+`
 * Model your entities with JDL Studio and download the resulting jhipster-jdl.jh file
 * Generate your entities with 
 `jhipster import-jdl jhipster-jdl.jh`
