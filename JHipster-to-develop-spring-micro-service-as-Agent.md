@@ -116,10 +116,57 @@ WARNING! Java 1.8 is not found on your computer. Your Java version is: 9.0.1
 Installing languages: en
 
 ***
+At the end of the installation you may be given some warning messages. So then you have to install them and start the installation process again.
+
+`sudo npm install packagename@version`
+
+After successfull installation follwoing message will be displayed.
+***
+Application successfully committed to Git.
+
+If you find JHipster useful consider sponsoring the project https://www.jhipster.tech/sponsors/
+
+Server application generated successfully.
+
+Run your Spring Boot application:
+./mvnw
+
+Client application generated successfully.
+
+Start your Webpack development server with:
+ npm start
+
+
+> agent@0.0.0 cleanup /home/tharanga/Documents/INCUBATOR/egg-1/git/tt-center/AGENTS/Agent-pc
+> rimraf target/{aot,www}
+
+***
+Now you should be able to run the project with intelijj idea.
+So first of all you have to activate it's command line launcher.
+This option is not available on Windows, otherwise you can find it in the Tools menu.
+
+Tools | Create Command-line Launcher (available on Mac/Linux).
+
+*Open Intelij idea IDE.
+
+*Go to Tools -- > Generate Command line launcher
+
+*Provide a path to create the launcher script
+
+Then you an run applications with idea command.
+`cd <folder you setup your applicaiton`
+
+`idea pom.xml`
+
+Then Intellij idea will be started with jhipster created files for the project.
+
 
 
 `
 * Model your entities with JDL Studio and download the resulting jhipster-jdl.jh file
+
+https://start.jhipster.tech/jdl-studio/
+
 * Generate your entities with 
 `jhipster import-jdl jhipster-jdl.jh`
 
